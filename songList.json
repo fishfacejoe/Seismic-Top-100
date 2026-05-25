@@ -1,0 +1,702 @@
+[
+    {
+        "id": 1,
+        "anime": "86 Eighty-Six - Insert Song",
+        "name": "\"Voices of the Chord\" by Gemie",
+        "video": "https://naedist.animemusicquiz.com/u39ain.webm",
+        "mp3": "https://naedist.animemusicquiz.com/6ma3h7.mp3"
+    },
+    {
+        "id": 2,
+        "anime": "A Certain Magical Index II - Ending 2",
+        "name": "\"Memories Last\" by Maon Kurosaki",
+        "video": "https://naedist.animemusicquiz.com/ar12wl.webm",
+        "mp3": "https://naedist.animemusicquiz.com/ngojdm.mp3"
+    },
+    {
+        "id": 3,
+        "anime": "A Turtle's Shell Is a Human's Ribs - Ending 1",
+        "name": "\"Like\" by OCTPATH",
+        "video": "https://naedist.animemusicquiz.com/yvu2zd.webm",
+        "mp3": "https://naedist.animemusicquiz.com/byk6mm.mp3"
+    },
+    {
+        "id": 4,
+        "anime": "A3! Season Autumn & Winter - Ending 1",
+        "name": "\"ZERO LIMIT\" by Aki-gumi",
+        "video": "https://naedist.animemusicquiz.com/7snq74.webm",
+        "mp3": "https://naedist.animemusicquiz.com/qbb0tw.mp3"
+    },
+    {
+        "id": 5,
+        "anime": "ACCA: 13-Territory Inspection Dept. - Opening 1",
+        "name": "\"Shadow and Truth\" by ONE III NOTES",
+        "video": "https://naedist.animemusicquiz.com/gdbuzd.webm",
+        "mp3": "https://naedist.animemusicquiz.com/fyc0e2.mp3"
+    },
+    {
+        "id": 6,
+        "anime": "Air Gear - Opening 1",
+        "name": "\"Chain\" by BACK-ON",
+        "video": "https://naedist.animemusicquiz.com/o6drw7.webm",
+        "mp3": "https://naedist.animemusicquiz.com/ayehyz.mp3"
+    },
+    {
+        "id": 7,
+        "anime": "Attack on Titan Final Season - Opening 1",
+        "name": "\"The Rumbling\" by SiM",
+        "video": "https://naedist.animemusicquiz.com/sm619u.webm",
+        "mp3": "https://naedist.animemusicquiz.com/3m39p3.mp3"
+    },
+    {
+        "id": 8,
+        "anime": "Bastard!! Heavy Metal Dark Fantasy - Opening 1",
+        "name": "\"BLOODY POWER FAME\" by coldrain",
+        "video": "https://naedist.animemusicquiz.com/77ly8n.webm",
+        "mp3": "https://naedist.animemusicquiz.com/7co57r.mp3"
+    },
+    {
+        "id": 9,
+        "anime": "Beyblade X - Opening 1",
+        "name": "\"Prove\" by ONE OK ROCK",
+        "video": "https://naedist.animemusicquiz.com/jdwq2f.webm",
+        "mp3": "https://naedist.animemusicquiz.com/oxv2fr.mp3"
+    },
+    {
+        "id": 10,
+        "anime": "Beyblade X - Ending 3",
+        "name": "\"Stay Gold\" by Jax Jones, Ado",
+        "video": "https://naedist.animemusicquiz.com/jik3k0.webm",
+        "mp3": "https://naedist.animemusicquiz.com/5e8z7u.mp3"
+    },
+    {
+        "id": 11,
+        "anime": "Black Butler - Ending 1",
+        "name": "\"I'm ALIVE!\" by BECCA",
+        "video": "https://naedist.animemusicquiz.com/tbnpld.webm",
+        "mp3": "https://naedist.animemusicquiz.com/q140tg.mp3"
+    },
+    {
+        "id": 12,
+        "anime": "Black Clover - Ending 14",
+        "name": "\"BEAUTIFUL\" by TREASURE",
+        "video": "https://naedist.animemusicquiz.com/evoy9g.webm",
+        "mp3": "https://naedist.animemusicquiz.com/fgymmi.mp3"
+    },
+    {
+        "id": 13,
+        "anime": "Black Clover - Opening 12",
+        "name": "\"Eien ni Hikare (Everlasting Shine)\" by TOMORROW X TOGETHER",
+        "video": "https://naedist.animemusicquiz.com/jwj0vi.webm",
+        "mp3": "https://naedist.animemusicquiz.com/lkwg0n.mp3"
+    },
+    {
+        "id": 14,
+        "anime": "Bleach - Opening 7",
+        "name": "\"After Dark\" by ASIAN KUNG-FU GENERATION",
+        "video": "https://naedist.animemusicquiz.com/whhreo.webm",
+        "mp3": "https://naedist.animemusicquiz.com/htasnc.mp3"
+    },
+    {
+        "id": 15,
+        "anime": "Bleach - Ending 28",
+        "name": "\"Haruka Kanata\" by UNLIMITS",
+        "video": "https://naedist.animemusicquiz.com/skssmv.webm",
+        "mp3": "https://naedist.animemusicquiz.com/2syztb.mp3"
+    },
+    {
+        "id": 16,
+        "anime": "Blood Blockade Battlefront & Beyond - Ending 1",
+        "name": "\"Step Up LOVE\" by DAOKO×Yasuyuki Okamura",
+        "video": "https://naedist.animemusicquiz.com/m7b6qz.webm",
+        "mp3": "https://naedist.animemusicquiz.com/nkidxf.mp3"
+    },
+    {
+        "id": 17,
+        "anime": "Blue Exorcist: The Movie - Ending 1",
+        "name": "\"REVERSI\" by UVERworld",
+        "video": "https://naedist.animemusicquiz.com/m2c3zi.webm",
+        "mp3": "https://naedist.animemusicquiz.com/hs0i5w.mp3"
+    },
+    {
+        "id": 18,
+        "anime": "Chainsaw Man - Ending 8",
+        "name": "\"first death\" by TK from Ling Tosite Sigure",
+        "video": "https://naedist.animemusicquiz.com/pz9aq0.webm",
+        "mp3": "https://naedist.animemusicquiz.com/g5q99o.mp3"
+    },
+    {
+        "id": 19,
+        "anime": "Chainsaw Man - Ending 1",
+        "name": "\"CHAINSAW BLOOD\" by Vaundy",
+        "video": "https://naedist.animemusicquiz.com/p9bkcr.webm",
+        "mp3": "https://naedist.animemusicquiz.com/31jb1l.mp3"
+    },
+    {
+        "id": 20,
+        "anime": "Code Geass: Rozé of the Recapture - Opening 1",
+        "name": "\"Running In My Head\" by MIYAVI",
+        "video": "https://naedist.animemusicquiz.com/osxxxu.webm",
+        "mp3": "https://naedist.animemusicquiz.com/glywpk.mp3"
+    },
+    {
+        "id": 21,
+        "anime": "D_Cide Traumerei - Ending 1",
+        "name": "\"BLACK LOTUS\" by RONDO from D4DJ",
+        "video": "https://naedist.animemusicquiz.com/1uzquk.webm",
+        "mp3": "https://naedist.animemusicquiz.com/gevvpv.mp3"
+    },
+    {
+        "id": 22,
+        "anime": "Danganronpa 3: The End of Hope's Peak High School - Future Arc - Ending 1",
+        "name": "\"Recall THE END\" by TRUSTRICK",
+        "video": "https://naedist.animemusicquiz.com/577rp9.webm",
+        "mp3": "https://naedist.animemusicquiz.com/wtlj9v.mp3"
+    },
+    {
+        "id": 23,
+        "anime": "Dark Moon: The Blood Altar - Ending 1",
+        "name": "\"Fatal Trouble\" by ENHYPEN",
+        "video": "https://naedist.animemusicquiz.com/o6f83ookc4hyxffv.webm",
+        "mp3": "https://naedist.animemusicquiz.com/83ymt3.mp3"
+    },
+    {
+        "id": 24,
+        "anime": "Death Parade - Ending 1",
+        "name": "\"Last Theater\" by NoisyCell",
+        "video": "https://naedist.animemusicquiz.com/wifegm.webm",
+        "mp3": "https://naedist.animemusicquiz.com/n9pmin.mp3"
+    },
+    {
+        "id": 25,
+        "anime": "Deltora Quest - Opening 3",
+        "name": "\"In This Life~Tabidachi made no 3 Step\" by Delta Goodrem",
+        "video": "https://naedist.animemusicquiz.com/vbceh3.webm",
+        "mp3": "https://naedist.animemusicquiz.com/nh69y7.mp3"
+    },
+    {
+        "id": 26,
+        "anime": "Dragon Ball Super: Broly - Ending 1",
+        "name": "\"Blizzard\" by Daichi Miura",
+        "video": "https://naedist.animemusicquiz.com/dibbz1.webm",
+        "mp3": "https://naedist.animemusicquiz.com/ckxx3k.mp3"
+    },
+    {
+        "id": 27,
+        "anime": "Durarara!! ×2 The First Arc - Ending 1",
+        "name": "\"NEVER SAY NEVER\" by THREE LIGHTS DOWN KINGS",
+        "video": "https://naedist.animemusicquiz.com/cnta1d.webm",
+        "mp3": "https://naedist.animemusicquiz.com/hrhvm9.mp3"
+    },
+    {
+        "id": 28,
+        "anime": "Edens Zero - Opening 2",
+        "name": "\"FOREVER\" by L'Arc~en~Ciel",
+        "video": "https://naedist.animemusicquiz.com/krnciq.webm",
+        "mp3": "https://naedist.animemusicquiz.com/vfendi.mp3"
+    },
+    {
+        "id": 29,
+        "anime": "Fairy Tail - Opening 1",
+        "name": "\"MASAYUME CHASING\" by BoA",
+        "video": "https://naedist.animemusicquiz.com/fzv4tq.webm",
+        "mp3": "https://naedist.animemusicquiz.com/pt3oj4.mp3"
+    },
+    {
+        "id": 30,
+        "anime": "Fairy Tail - Ending 8",
+        "name": "\"Landscape\" by SOLIDEMO",
+        "video": "https://naedist.animemusicquiz.com/qhooa6.webm",
+        "mp3": "https://naedist.animemusicquiz.com/933q4c.mp3"
+    },
+    {
+        "id": 31,
+        "anime": "Fate/Apocrypha - Ending 1",
+        "name": "\"Désir\" by GARNiDELiA",
+        "video": "https://naedist.animemusicquiz.com/7lg6eq.webm",
+        "mp3": "https://naedist.animemusicquiz.com/hyhb52.mp3"
+    },
+    {
+        "id": 32,
+        "anime": "Fate/Grand Order Absolute Demonic Front: Babylonia - Ending 2",
+        "name": "\"Prover\" by milet",
+        "video": "https://naedist.animemusicquiz.com/5ofcut.webm",
+        "mp3": "https://naedist.animemusicquiz.com/ipeor1.mp3"
+    },
+    {
+        "id": 33,
+        "anime": "Final Fantasy VII: Advent Children - Ending 1",
+        "name": "\"Safe and Sound\" by Kyosuke Himuro & Gerard Way",
+        "video": "https://naedist.animemusicquiz.com/rob382.webm",
+        "mp3": "https://naedist.animemusicquiz.com/ko6l8i.mp3"
+    },
+    {
+        "id": 34,
+        "anime": "Fire Force - Ending 1",
+        "name": "\"veil\" by Keina Suda",
+        "video": "https://naedist.animemusicquiz.com/ilq13x.webm",
+        "mp3": "https://naedist.animemusicquiz.com/wm4sr2.mp3"
+    },
+    {
+        "id": 35,
+        "anime": "Fullmetal Alchemist - Opening 4",
+        "name": "\"Rewrite\" by ASIAN KUNG-FU GENERATION",
+        "video": "https://naedist.animemusicquiz.com/8o44b1.webm",
+        "mp3": "https://naedist.animemusicquiz.com/bmoqko.mp3"
+    },
+    {
+        "id": 36,
+        "anime": "Golden Kamuy - Ending 1",
+        "name": "\"Subete ga Soko ni Arimasu You ni.\" by THE SPELLBOUND",
+        "video": "https://naedist.animemusicquiz.com/2paone.webm",
+        "mp3": "https://naedist.animemusicquiz.com/jhey93.mp3"
+    },
+    {
+        "id": 37,
+        "anime": "Golden Kamuy - Ending 1",
+        "name": "\"Yuusetsu\" by THE SIXTH LIE",
+        "video": "https://naedist.animemusicquiz.com/cqx0uu.webm",
+        "mp3": "https://naedist.animemusicquiz.com/xvluki.mp3"
+    },
+    {
+        "id": 38,
+        "anime": "Haikyu!! 2nd Season - Ending 1",
+        "name": "\"Climber\" by Galileo Galilei",
+        "video": "https://naedist.animemusicquiz.com/7twva1.webm",
+        "mp3": "https://naedist.animemusicquiz.com/3nc5cv.mp3"
+    },
+    {
+        "id": 39,
+        "anime": "Hello World - Insert Song",
+        "name": "\"Lost Game (Movie ver.)\" by Nulbarich",
+        "video": "https://naedist.animemusicquiz.com/szsaf6.webm",
+        "mp3": "https://naedist.animemusicquiz.com/dkbgj7.mp3"
+    },
+    {
+        "id": 40,
+        "anime": "High Card - Ending 1",
+        "name": "\"Hakuchuumu\" by Raon",
+        "video": "https://naedist.animemusicquiz.com/t1eixu.webm",
+        "mp3": "https://naedist.animemusicquiz.com/xxbs54.mp3"
+    },
+    {
+        "id": 41,
+        "anime": "Hortensia Saga - Insert Song",
+        "name": "\"REVIVER\" by MY FIRST STORY",
+        "video": "https://naedist.animemusicquiz.com/x2xu95.webm",
+        "mp3": "https://naedist.animemusicquiz.com/dhoj9q.mp3"
+    },
+    {
+        "id": 42,
+        "anime": "Hunter x Hunter - Ending 6",
+        "name": "\"Hyouri Ittai\" by Yuzu",
+        "video": "https://naedist.animemusicquiz.com/ca208v.webm",
+        "mp3": "https://naedist.animemusicquiz.com/wxcwe3.mp3"
+    },
+    {
+        "id": 43,
+        "anime": "Id: Invaded - Ending 1",
+        "name": "\"Other Side\" by MIYAVI",
+        "video": "https://naedist.animemusicquiz.com/j6wn6l.webm",
+        "mp3": "https://naedist.animemusicquiz.com/pkfyqw.mp3"
+    },
+    {
+        "id": 44,
+        "anime": "IDOLiSH7 Third Beat! - Ending 1",
+        "name": "\"IMPERIAL CHAIN\" by ŹOOĻ",
+        "video": "https://naedist.animemusicquiz.com/dstjgj.webm",
+        "mp3": "https://naedist.animemusicquiz.com/nd6s6o.mp3"
+    },
+    {
+        "id": 45,
+        "anime": "Jujutsu Kaisen - Opening 1",
+        "name": "\"Kaikai Kitan\" by Eve",
+        "video": "https://naedist.animemusicquiz.com/3d9bbl.webm",
+        "mp3": "https://naedist.animemusicquiz.com/alihvo.mp3"
+    },
+    {
+        "id": 46,
+        "anime": "Jujutsu Kaisen - Ending 1",
+        "name": "\"LOST IN PARADISE\" by ALI feat. AKLO",
+        "video": "https://naedist.animemusicquiz.com/gl94co.webm",
+        "mp3": "https://naedist.animemusicquiz.com/9zr4jm.mp3"
+    },
+    {
+        "id": 47,
+        "anime": "Kaiju No. 8 - Ending 1",
+        "name": "\"Nobody\" by ONEREPUBLIC",
+        "video": "https://naedist.animemusicquiz.com/n38jlx.webm",
+        "mp3": "https://naedist.animemusicquiz.com/d2a8nt.mp3"
+    },
+    {
+        "id": 48,
+        "anime": "Magical Girl Raising Project - Ending 1",
+        "name": "\"DREAMCATCHER\" by nano",
+        "video": "https://naedist.animemusicquiz.com/uz99kx.webm",
+        "mp3": "https://naedist.animemusicquiz.com/6jlvi1.mp3"
+    },
+    {
+        "id": 49,
+        "anime": "Major: World Series-hen - Yume no Shunkan e - Ending 1",
+        "name": "\"Time capsule\" by CLUTCHO",
+        "video": "https://naedist.animemusicquiz.com/wocsns.webm",
+        "mp3": "https://naedist.animemusicquiz.com/j4i18r.mp3"
+    },
+    {
+        "id": 50,
+        "anime": "Midnight Occult Civil Servants - Opening 1",
+        "name": "\"dis-communicate\" by Jun Fukuyama",
+        "video": "https://naedist.animemusicquiz.com/6uefgt.webm",
+        "mp3": "https://naedist.animemusicquiz.com/w5b6n3.mp3"
+    },
+    {
+        "id": 51,
+        "anime": "Mobile Suit Gundam 00 - Ending 2",
+        "name": "\"Friends\" by Stephanie",
+        "video": "https://naedist.animemusicquiz.com/s1nn6p.webm",
+        "mp3": "https://naedist.animemusicquiz.com/os0l0o.mp3"
+    },
+    {
+        "id": 52,
+        "anime": "Mobile Suit Gundam Unicorn RE:0096 - Ending 2",
+        "name": "\"merry-go-round\" by CHEMISTRY",
+        "video": "https://naedist.animemusicquiz.com/e59xyf.webm",
+        "mp3": "https://naedist.animemusicquiz.com/w5b9rn.mp3"
+    },
+    {
+        "id": 53,
+        "anime": "Mobile Suit Gundam: Hathaway's Flash - Ending 1",
+        "name": "\"Senkou\" by [Alexandros]",
+        "video": "https://naedist.animemusicquiz.com/enbifc.webm",
+        "mp3": "https://naedist.animemusicquiz.com/rjpmr6.mp3"
+    },
+    {
+        "id": 54,
+        "anime": "Monsto Anime: Masamune - Shimei no Akaki Yaiba - Ending 1",
+        "name": "\"todayyyyy\" by [Alexandros]",
+        "video": "https://naedist.animemusicquiz.com/0ga12v9p4lsgxkd3.webm",
+        "mp3": "https://naedist.animemusicquiz.com/kp1qj6.mp3"
+    },
+    {
+        "id": 55,
+        "anime": "Moriarty the Patriot - Opening 1",
+        "name": "\"TWISTED HEARTS\" by Tasuku Hatanaka",
+        "video": "https://naedist.animemusicquiz.com/cz67hk.webm",
+        "mp3": "https://naedist.animemusicquiz.com/fopufy.mp3"
+    },
+    {
+        "id": 56,
+        "anime": "My Hero Academia - Opening 1",
+        "name": "\"ODD FUTURE\" by UVERworld",
+        "video": "https://naedist.animemusicquiz.com/6l3a19.webm",
+        "mp3": "https://naedist.animemusicquiz.com/0qallz.mp3"
+    },
+    {
+        "id": 57,
+        "anime": "Naruto - Opening 10",
+        "name": "\"Good Bye, Good Luck\" by TOTALFAT",
+        "video": "https://naedist.animemusicquiz.com/nykao4.webm",
+        "mp3": "https://naedist.animemusicquiz.com/hxguz4.mp3"
+    },
+    {
+        "id": 58,
+        "anime": "Naruto Shippuuden - Opening 4",
+        "name": "\"CLOSER\" by Joe Inoue",
+        "video": "https://naedist.animemusicquiz.com/dwfpu9.webm",
+        "mp3": "https://naedist.animemusicquiz.com/wig9el.mp3"
+    },
+    {
+        "id": 59,
+        "anime": "Naruto Shippuuden - Opening 6",
+        "name": "\"Sign\" by FLOW",
+        "video": "https://naedist.animemusicquiz.com/1zz8kw.webm",
+        "mp3": "https://naedist.animemusicquiz.com/kb4rtj.mp3"
+    },
+    {
+        "id": 60,
+        "anime": "Naruto Shippuuden - Ending 20",
+        "name": "\"By My Side\" by Hemenway",
+        "video": "https://naedist.animemusicquiz.com/93qusz.webm",
+        "mp3": "https://naedist.animemusicquiz.com/y03p99.mp3"
+    },
+    {
+        "id": 61,
+        "anime": "Ninja Kamui - Opening 1",
+        "name": "\"Vengeance\" by coldrain",
+        "video": "https://naedist.animemusicquiz.com/4nbco5.webm",
+        "mp3": "https://naedist.animemusicquiz.com/4r9qhs.mp3"
+    },
+    {
+        "id": 62,
+        "anime": "Nobunaga Concerto - Ending 1",
+        "name": "\"Fukagyaku Replace\" by MY FIRST STORY",
+        "video": "https://naedist.animemusicquiz.com/qkcpg2.webm",
+        "mp3": "https://naedist.animemusicquiz.com/cvhv1j.mp3"
+    },
+    {
+        "id": 63,
+        "anime": "One Piece - Opening 23",
+        "name": "\"DREAMIN' ON\" by Da-iCE",
+        "video": "https://naedist.animemusicquiz.com/hnfwlu.webm",
+        "mp3": "https://naedist.animemusicquiz.com/dgd9td.mp3"
+    },
+    {
+        "id": 64,
+        "anime": "Pet - Ending 1",
+        "name": "\"image _____\" by Memai SIREN",
+        "video": "https://naedist.animemusicquiz.com/jamzzr.webm",
+        "mp3": "https://naedist.animemusicquiz.com/r14zuz.mp3"
+    },
+    {
+        "id": 65,
+        "anime": "Platinum End - Opening 1",
+        "name": "\"Sense\" by BAND-MAID",
+        "video": "https://naedist.animemusicquiz.com/u2qey0.webm",
+        "mp3": "https://naedist.animemusicquiz.com/dignsx.mp3"
+    },
+    {
+        "id": 66,
+        "anime": "Pokémon: Coco - Opening 1",
+        "name": "\"Coco\" by Beverly",
+        "video": "https://naedist.animemusicquiz.com/qmdse5.webm",
+        "mp3": "https://naedist.animemusicquiz.com/9z0l0u.mp3"
+    },
+    {
+        "id": 67,
+        "anime": "Psycho-Pass 2 - Ending 1",
+        "name": "\"Fallen\" by EGOIST",
+        "video": "https://naedist.animemusicquiz.com/rnv1ff.webm",
+        "mp3": "https://naedist.animemusicquiz.com/dfcv9u.mp3"
+    },
+    {
+        "id": 68,
+        "anime": "Rainbow - Ending 1",
+        "name": "\"A FAR-OFF DISTANCE\" by GALNERYUS",
+        "video": "https://naedist.animemusicquiz.com/8ymgxe.webm",
+        "mp3": "https://naedist.animemusicquiz.com/pv5i2c.mp3"
+    },
+    {
+        "id": 69,
+        "anime": "Raven of the Inner Palace - Ending 1",
+        "name": "\"Natsu no Yuki\" by krage",
+        "video": "https://naedist.animemusicquiz.com/3j3ifv.webm",
+        "mp3": "https://naedist.animemusicquiz.com/mtij1v.mp3"
+    },
+    {
+        "id": 70,
+        "anime": "Re-Main - Opening 1",
+        "name": "\"Forget Me Not\" by ENHYPEN",
+        "video": "https://naedist.animemusicquiz.com/yjrqrw.webm",
+        "mp3": "https://naedist.animemusicquiz.com/s82k8a.mp3"
+    },
+    {
+        "id": 71,
+        "anime": "Re: Hamatora - Opening 1",
+        "name": "\"Sen no Tsubasa\" by livetune adding Takuro Sugawara (from 9mm Parabellum Bullet)",
+        "video": "https://naedist.animemusicquiz.com/75i89h.webm",
+        "mp3": "https://naedist.animemusicquiz.com/bac6ga.mp3"
+    },
+    {
+        "id": 72,
+        "anime": "Record of Grancrest War - Ending 2",
+        "name": "\"Shoudou\" by Mashiro Ayano",
+        "video": "https://naedist.animemusicquiz.com/4vdq6i.webm",
+        "mp3": "https://naedist.animemusicquiz.com/m9a9eb.mp3"
+    },
+    {
+        "id": 73,
+        "anime": "ReLIFE - Ending 8",
+        "name": "\"Yuki no Hana\" by Mika Nakashima",
+        "video": "https://naedist.animemusicquiz.com/tpdw8b.webm",
+        "mp3": "https://naedist.animemusicquiz.com/secdxf.mp3"
+    },
+    {
+        "id": 74,
+        "anime": "Run with the Wind - Ending 1",
+        "name": "\"Reset\" by Taichi Mukai",
+        "video": "https://naedist.animemusicquiz.com/57k6c4.webm",
+        "mp3": "https://naedist.animemusicquiz.com/z604np.mp3"
+    },
+    {
+        "id": 75,
+        "anime": "Sarazanmai - Opening 1",
+        "name": "\"Massara\" by KANA-BOON",
+        "video": "https://naedist.animemusicquiz.com/360nwx.webm",
+        "mp3": "https://naedist.animemusicquiz.com/814whk.mp3"
+    },
+    {
+        "id": 76,
+        "anime": "Sengoku Basara: End of Judgement - Opening 1",
+        "name": "\"Thunderclap\" by Fear, and Loathing in Las Vegas",
+        "video": "https://naedist.animemusicquiz.com/35jwmp.webm",
+        "mp3": "https://naedist.animemusicquiz.com/nne18h.mp3"
+    },
+    {
+        "id": 77,
+        "anime": "Seraph of the End: Vampire Reign - Opening 1",
+        "name": "\"X.U.\" by SawanoHiroyuki[nZk]:Gemie",
+        "video": "https://naedist.animemusicquiz.com/ammfrq.webm",
+        "mp3": "https://naedist.animemusicquiz.com/7qcy59bq63zbbuua.mp3"
+    },
+    {
+        "id": 78,
+        "anime": "Sky Wizards Academy - Ending 1",
+        "name": "\"Hallelujah\" by la la larks",
+        "video": "https://naedist.animemusicquiz.com/icqice.webm",
+        "mp3": "https://naedist.animemusicquiz.com/mncysb.mp3"
+    },
+    {
+        "id": 79,
+        "anime": "Solo Leveling - Opening 1",
+        "name": "\"LEveL\" by SawanoHiroyuki[nZk]:TOMORROW X TOGETHER",
+        "video": "https://naedist.animemusicquiz.com/fldq9b.webm",
+        "mp3": "https://naedist.animemusicquiz.com/dphon3.mp3"
+    },
+    {
+        "id": 80,
+        "anime": "Sonny Boy - Insert Song",
+        "name": "\"Let There Be Light Again\" by Sunset Rollercoaster",
+        "video": "https://naedist.animemusicquiz.com/g49lc4.webm",
+        "mp3": "https://naedist.animemusicquiz.com/3vaats.mp3"
+    },
+    {
+        "id": 81,
+        "anime": "Soul Eater - Opening 2",
+        "name": "\"PAPERMOON\" by Tommy heavenly⁶",
+        "video": "https://naedist.animemusicquiz.com/s1lotg.webm",
+        "mp3": "https://naedist.animemusicquiz.com/tvkumh.mp3"
+    },
+    {
+        "id": 82,
+        "anime": "Space Brothers - Ending 1",
+        "name": "\"Subarashiki Sekai\" by Rake",
+        "video": "https://naedist.animemusicquiz.com/8hbnst.webm",
+        "mp3": "https://naedist.animemusicquiz.com/t9adjc.mp3"
+    },
+    {
+        "id": 83,
+        "anime": "Space Brothers - Ending 5",
+        "name": "\"BEYOND\" by Miho Fukuhara",
+        "video": "https://naedist.animemusicquiz.com/llwahq.webm",
+        "mp3": "https://naedist.animemusicquiz.com/a33m3j.mp3"
+    },
+    {
+        "id": 84,
+        "anime": "Supernatural: The Anime Series - Ending 1",
+        "name": "\"In My Head\" by CNBLUE",
+        "video": "https://naedist.animemusicquiz.com/dvm05j.webm",
+        "mp3": "https://naedist.animemusicquiz.com/gxh2y0.mp3"
+    },
+    {
+        "id": 85,
+        "anime": "Terraformars - Opening 1",
+        "name": "\"AMAZING BREAK\" by TERRASPEX",
+        "video": "https://naedist.animemusicquiz.com/xbh0lz.webm",
+        "mp3": "https://naedist.animemusicquiz.com/x8cs9n.mp3"
+    },
+    {
+        "id": 86,
+        "anime": "The Girl in Twilight - Insert Song",
+        "name": "\"Grab my Hand\" by Shiori Sasaki",
+        "video": "https://naedist.animemusicquiz.com/th2l4p.webm",
+        "mp3": "https://naedist.animemusicquiz.com/gnlij6.mp3"
+    },
+    {
+        "id": 87,
+        "anime": "The God of High School - Opening 1",
+        "name": "\"Contradiction\" by KSUKE feat. Tyler Carter",
+        "video": "https://naedist.animemusicquiz.com/y78m04.webm",
+        "mp3": "https://naedist.animemusicquiz.com/cqyvhq.mp3"
+    },
+    {
+        "id": 88,
+        "anime": "The Promised Neverland - Opening 1",
+        "name": "\"Touch off\" by UVERworld",
+        "video": "https://naedist.animemusicquiz.com/dpymb3.webm",
+        "mp3": "https://naedist.animemusicquiz.com/bij29k.mp3"
+    },
+    {
+        "id": 89,
+        "anime": "The Rising of the Shield Hero - Opening 1",
+        "name": "\"RISE\" by MADKID",
+        "video": "https://naedist.animemusicquiz.com/ru0tpc.webm",
+        "mp3": "https://naedist.animemusicquiz.com/xxoha6.mp3"
+    },
+    {
+        "id": 90,
+        "anime": "The Summer Hikaru Died - Opening 1",
+        "name": "\"Saikai\" by Vaundy",
+        "video": "https://naedist.animemusicquiz.com/vyn2ng5tspz1rgqu.webm",
+        "mp3": "https://naedist.animemusicquiz.com/vbq5p8qapk7pd93f.mp3"
+    },
+    {
+        "id": 91,
+        "anime": "Tokyo Revengers: Christmas Showdown - Opening 1",
+        "name": "\"White Noise\" by Official HIGE DANdism",
+        "video": "https://naedist.animemusicquiz.com/u07fyx.webm",
+        "mp3": "https://naedist.animemusicquiz.com/l69hds.mp3"
+    },
+    {
+        "id": 92,
+        "anime": "Tower of God - Ending 1",
+        "name": "\"SLUMP -Japanese ver.-\" by Stray Kids",
+        "video": "https://naedist.animemusicquiz.com/5rav4j.webm",
+        "mp3": "https://naedist.animemusicquiz.com/gsaqnq.mp3"
+    },
+    {
+        "id": 93,
+        "anime": "Twin Star Exorcists - Opening 3",
+        "name": "\"sync\" by lol",
+        "video": "https://naedist.animemusicquiz.com/p8xr6ht7p3z9dse4.webm",
+        "mp3": "https://naedist.animemusicquiz.com/1eezim.mp3"
+    },
+    {
+        "id": 94,
+        "anime": "Twin Star Exorcists - Ending 1",
+        "name": "\"Eyes\" by Hitomi Kaji",
+        "video": "https://naedist.animemusicquiz.com/qglinz8oouxwxv65.webm",
+        "mp3": "https://naedist.animemusicquiz.com/gotry0.mp3"
+    },
+    {
+        "id": 95,
+        "anime": "Vinland Saga Season 2 - Ending 1",
+        "name": "\"Without Love\" by LMYK",
+        "video": "https://naedist.animemusicquiz.com/vjxgql.webm",
+        "mp3": "https://naedist.animemusicquiz.com/xy31mb.mp3"
+    },
+    {
+        "id": 96,
+        "anime": "Wave, Listen to Me! - Ending 1",
+        "name": "\"Pride\" by Harumi",
+        "video": "https://naedist.animemusicquiz.com/8qfm5l.webm",
+        "mp3": "https://naedist.animemusicquiz.com/gz4rwn.mp3"
+    },
+    {
+        "id": 97,
+        "anime": "World Trigger - Opening 1",
+        "name": "\"GIRIGIRI\" by Sonar Pocket",
+        "video": "https://naedist.animemusicquiz.com/mdj33y.webm",
+        "mp3": "https://naedist.animemusicquiz.com/2swan2.mp3"
+    },
+    {
+        "id": 98,
+        "anime": "Xam'd: Lost Memories - Ending 2",
+        "name": "\"Just Breathe\" by Kylee",
+        "video": "https://naedist.animemusicquiz.com/5ufapa.webm",
+        "mp3": "https://naedist.animemusicquiz.com/oi36v2.mp3"
+    },
+    {
+        "id": 99,
+        "anime": "Xam'd: Lost Memories - Ending 3",
+        "name": "\"Over U\" by Kylee",
+        "video": "https://naedist.animemusicquiz.com/sv5rss.webm",
+        "mp3": "https://naedist.animemusicquiz.com/2n4yzp.mp3"
+    },
+    {
+        "id": 100,
+        "anime": "Yashahime: Princess Half-Demon - Ending 1",
+        "name": "\"Break\" by Uru",
+        "video": "https://naedist.animemusicquiz.com/qbcc9u.webm",
+        "mp3": "https://naedist.animemusicquiz.com/i2c3q9.mp3"
+    }
+]
